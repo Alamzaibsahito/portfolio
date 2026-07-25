@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alam Zaib — AI Chatbot & Full-Stack Developer</title>
+<meta name="description" content="Alam Zaib — 20-year-old AI developer from Pakistan building conversational AI agents, chatbots, and full-stack apps with Python, Next.js & OpenAI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="noise-overlay"></div>
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<header class="nav">
+  <a href="#top" class="nav-logo">alam<span>_</span>zaib</a>
+
+  <nav class="nav-links">
+    <a href="#projects">projects</a>
+    <a href="#skills">skills</a>
+    <a href="#experience">experience</a>
+    <a href="#contact">contact</a>
+  </nav>
+
+  <a href="https://github.com/Alamzaibsahito" target="_blank" rel="noopener" class="nav-cta">GitHub ↗</a>
+
+  <button class="nav-burger" id="navBurger" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#projects">Projects</a>
+  <a href="#skills">Skills</a>
+  <a href="#experience">Experience</a>
+  <a href="#contact">Contact</a>
+  <a href="https://github.com/Alamzaibsahito" target="_blank" rel="noopener">GitHub ↗</a>
+</div>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <div class="eyebrow-row">
+        <span class="avatar-chip">
+          <img class="profile-photo" alt="Alam Zaib">
+          <span class="status-dot"></span>
+        </span>
+        <p class="eyebrow">// available for work</p>
+      </div>
+
+      <h1>Alam Zaib</h1>
+      <p class="role">AI Chatbot &amp; Full-Stack Developer</p>
+      <p class="tagline">20-year-old developer from Pakistan, building conversational AI agents and full-stack apps — from memory-aware chatbots to production-style Next.js interfaces.</p>
+
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">20</span><span class="stat-label">years old</span></div>
+        <div class="stat"><span class="stat-num">2+</span><span class="stat-label">years building</span></div>
+        <div class="stat"><span class="stat-num">60+</span><span class="stat-label">repositories</span></div>
+        <div class="stat"><span class="stat-num">Py / TS</span><span class="stat-label">core stack</span></div>
+      </div>
+
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+      </div>
+    </div>
+
+    <div class="hero-terminal">
+      <div class="terminal-window">
+        <div class="terminal-bar">
+          <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+          <span class="terminal-title">chatbot.py — session</span>
+        </div>
+        <div class="terminal-body" id="terminal-body">
+          <!-- filled by script.js -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about-label">01 — about</div>
+
+    <div class="about-grid">
+      <div class="about-photo">
+        <div class="photo-frame">
+          <img class="profile-photo" alt="Alam Zaib — AI Developer">
+        </div>
+        <div class="photo-tag">Based in Pakistan 🇵🇰</div>
+      </div>
+
+      <p class="about-text">
+        I'm Alam Zaib, an AI developer based in Pakistan, focused on building agents that actually remember context — not just respond to it. My core project, a Chainlit-powered chatbot using the Gemini API, keeps track of multi-turn conversations so the bot holds a real thread instead of resetting every message. I build full-stack with Next.js and Node.js, work with the OpenAI Agent SDK for agentic workflows, and follow spec-driven development to ship features with clear requirements instead of guesswork.
+      </p>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects" id="projects">
+    <div class="section-head">
+      <div class="about-label">02 — projects</div>
+      <h2>Featured Work</h2>
+    </div>
+
+    <div class="project-grid">
+
+      <div class="project-card featured">
+        <div class="project-top">
+          <span class="project-flag">Featured</span>
+        </div>
+        <h3>Memory-Aware AI Chatbot</h3>
+        <p>A conversational AI chatbot built with Chainlit and powered by the Gemini API. Supports multi-turn conversations with memory, so the bot recalls past messages across the session.</p>
+        <div class="project-tags">
+          <span>Python</span><span>Chainlit</span><span>Gemini API</span><span>Conversational AI</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/Alamzaibsahito/chatbot" target="_blank" rel="noopener">Code ↗</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-top">
+          <span class="project-flag">Utility</span>
+        </div>
+        <h3>Simple Calculator</h3>
+        <p>A clean, dependency-light calculator app — built to nail the fundamentals of logic, state, and UI before scaling up to bigger tools.</p>
+        <div class="project-tags">
+          <span>JavaScript</span><span>Logic</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/Alamzaibsahito/simple-calculator" target="_blank" rel="noopener">Code ↗</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-top">
+          <span class="project-flag">Practice</span>
+        </div>
+        <h3>TypeScript Assignment Series</h3>
+        <p>A series of structured practice repos (loops, control flow, first assignments) used to build strong TypeScript fundamentals rep by rep.</p>
+        <div class="project-tags">
+          <span>TypeScript</span><span>Fundamentals</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/Alamzaibsahito?tab=repositories" target="_blank" rel="noopener">Code ↗</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-top">
+          <span class="project-flag">Explore</span>
+        </div>
+        <h3>60+ More Repositories</h3>
+        <p>The rest of the experiments, assignments, and side builds live on GitHub — the full trail of how the fundamentals got built.</p>
+        <div class="project-tags">
+          <span>View all ↗</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/Alamzaibsahito?tab=repositories" target="_blank" rel="noopener">Code ↗</a>
+        </div>
+      </div>
+
+    </div>
+
+    <p class="projects-note">Live demo links go here as soon as you share the deployed URLs for each project.</p>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills" id="skills">
+    <div class="section-head">
+      <div class="about-label">03 — skills</div>
+      <h2>Core Toolkit</h2>
+    </div>
+
+    <div class="skills-columns">
+      <div class="skills-col">
+        <h4>Languages</h4>
+        <div class="skills-grid">
+          <div class="skill-item"><span class="skill-name">Python</span><span class="skill-bar"><i style="--w:90%"></i></span></div>
+          <div class="skill-item"><span class="skill-name">TypeScript</span><span class="skill-bar"><i style="--w:80%"></i></span></div>
+          <div class="skill-item"><span class="skill-name">JavaScript</span><span class="skill-bar"><i style="--w:80%"></i></span></div>
+        </div>
+      </div>
+
+      <div class="skills-col">
+        <h4>AI &amp; Agents</h4>
+        <div class="skills-grid">
+          <div class="skill-item"><span class="skill-name">OpenAI Agent SDK</span><span class="skill-bar"><i style="--w:80%"></i></span></div>
+          <div class="skill-item"><span class="skill-name">Gemini API</span><span class="skill-bar"><i style="--w:85%"></i></span></div>
+          <div class="skill-item"><span class="skill-name">Chainlit</span><span class="skill-bar"><i style="--w:85%"></i></span></div>
+        </div>
+      </div>
+
+      <div class="skills-col">
+        <h4>Frameworks &amp; Process</h4>
+        <div class="skills-grid">
+          <div class="skill-item"><span class="skill-name">Next.js</span><span class="skill-bar"><i style="--w:78%"></i></span></div>
+          <div class="skill-item"><span class="skill-name">Node.js</span><span class="skill-bar"><i style="--w:78%"></i></span></div>
+          <div class="skill-item"><span class="skill-name">Spec-Driven Development</span><span class="skill-bar"><i style="--w:85%"></i></span></div>
+          <div class="skill-item"><span class="skill-name">Git &amp; GitHub</span><span class="skill-bar"><i style="--w:90%"></i></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="experience" id="experience">
+    <div class="section-head">
+      <div class="about-label">04 — experience</div>
+      <h2>Timeline</h2>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">2024 — Present</span>
+          <h3>AI &amp; Full-Stack Developer</h3>
+          <p>Two years of hands-on building — from a memory-aware Gemini-powered chatbot to Next.js apps and agentic workflows with the OpenAI Agent SDK — steadily moving from fundamentals to production-style AI tooling, following spec-driven development along the way.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="about-label">05 — contact</div>
+
+    <div class="contact-card">
+      <div class="contact-socials">
+        <a href="https://github.com/Alamzaibsahito" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.75 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.56-.29-5.25-1.28-5.25-5.7 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.06 11.06 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.09 0 4.43-2.7 5.4-5.27 5.69.42.36.78 1.08.78 2.17 0 1.57-.02 2.83-.02 3.22 0 .3.2.66.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/alam-zaib-7276972ba" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.11 20.45H3.56V9h3.55v11.45z"/></svg>
+        </a>
+        <a href="https://www.facebook.com/share/1EHrX245kw/" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.51 1.49-3.9 3.77-3.9 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.89h2.78l-.44 2.91h-2.34V22c4.78-.76 8.44-4.92 8.44-9.94z"/></svg>
+        </a>
+      </div>
+
+      <div class="contact-form-side">
+        <h2>Let's <span class="accent-text">talk</span></h2>
+        <p>Open to freelance work, collabs, and interesting AI problems — reach out directly or send a message below and I'll get back to you soon.</p>
+
+        <form id="contactForm" class="contact-form">
+          <label>Your Name
+            <input type="text" id="cf-name" placeholder="Your name" required>
+          </label>
+          <label>Your Email
+            <input type="email" id="cf-email" placeholder="you@email.com" required>
+          </label>
+          <label>Your Message
+            <textarea id="cf-message" rows="4" placeholder="Type your message here..." required></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+
+        <a class="contact-location" href="https://www.google.com/maps/place/New+Dumbaalo,+Pakistan/@25.1464208,68.9504528,16z/data=!3m1!4b1!4m6!3m5!1s0x394e9c2a92cd97cd:0x61138850b9818475!8m2!3d25.1464215!4d68.9554496!16s%2Fg%2F113jzh6b1" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/></svg>
+          New Dumbaalo, Pakistan ↗
+        </a>
+      </div>
+
+      <div class="contact-photo-side">
+        <div class="blob-bg"></div>
+        <div class="blob-photo">
+          <img class="profile-photo" alt="Alam Zaib">
+        </div>
+        <div class="contact-badge">Available for work</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>Built by Alam Zaib</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

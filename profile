@@ -1,0 +1,1 @@
+c:\Users\Admin\OneDrive\图片\Camera Roll\Alamzaib.jpeg
